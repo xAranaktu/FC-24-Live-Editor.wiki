@@ -8,7 +8,7 @@ It's dedicated for single player manager career mode, but there are some dedicat
 Modding, editing game memory, editing database, API for developers and many other features that you never dreamed about.
 
 ### Before you pledge on Patreon/buy the game
-This year the game is protected with brand new EA Anticheat. Using the tool may flag your account and EA may ban it later on.
+The game is protected with EA Anticheat. Using the tool may flag your account and EA may ban it later on.
 You are using the tool at your own risk.
 
 - This tool doesn't work online. You won't be able to connect with EA servers while using it. This is intended, and won't be "fixed".

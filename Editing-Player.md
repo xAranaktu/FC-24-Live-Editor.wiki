@@ -9,7 +9,9 @@
 - [Saving changes](#saving-changes)
 
 The FC Live Editor tool is designed to work in **Manager Career Mode**. 
-Some features may not work in player career mode or tournament mode
+Some features may not work in player career mode or tournament mode.
+
+If you want to edit your player in created player career mode check [Editing VPRO](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-VPRO)
 
 It **won't work in online game modes like Pro Clubs/Volta/FUT**
 

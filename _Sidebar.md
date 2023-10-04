@@ -5,6 +5,7 @@
 * [LUA API v2](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/LUA-API-v2)
 * Guides
     * [Editing Player](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Player)
+    * [Editing VPRO](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-VPRO)
     * [Editing Team](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Team)
     * [Creating Job Offers](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Creating-Job-Offer)
     * [Player Transfers](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Player-Transfers)

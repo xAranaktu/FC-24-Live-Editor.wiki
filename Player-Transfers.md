@@ -4,7 +4,6 @@ You can transfer the players from your team and to your team. Transfer will go t
 - [Transferring player](#transferring-player)
   * [Open Player Editor](#open-player-editor)
   * [Transfer Player](#transfer-player)
-  * [Transfer Your Player in Player Career Mode](#transfer-your-player-in-player-career-mode)
 
 # Transferring player
 
@@ -42,25 +41,3 @@ To open player editor:
 - Press Finalise transfer button
 
 If you want to loan player, just click on `Loan` menu item instead of `Transfer` menu item, or tick the `Is Loan?` checkbox when filling transfer player form.
-
-## Transfer Your Player in Player Career Mode
-
-In player career mode it's a little bit different.
-You can't transfer player directly to the team you want, but you can create transfer offer. Transfer window must be open to make it happen.
-
-- When you are in player editor click on `Player` -> `Transfer`
-
-![](https://i.imgur.com/KMyQGch.png)
-
-- Fill the form
-- Press Finalise transfer button
-
-![](https://i.imgur.com/cqwzQpz.png)
-
--  Now, Enter Squad hub -> Click on your player -> View Offers
-
-![](https://i.imgur.com/ExzrceE.png)
-
-- And accept the offer you created
-
-![](https://i.imgur.com/cRNLaZz.png)

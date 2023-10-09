@@ -12,7 +12,7 @@
   - If you have got a request write [here](https://github.com/xAranaktu/FC-24-Live-Editor/labels/enhancement) and maybe one day you will see it added to the table.
 
 * __Where can I report bug?__
-  - On [Discord](https://discord.gg/va9EtdB) or [here](https://github.com/xAranaktu/FC-24-Live-Editor/labels/bug)
+  - On [Discord](https://discord.gg/SbV45F7FJk) or [here](https://github.com/xAranaktu/FC-24-Live-Editor/labels/bug)
 
 * __Where can I find live editor logs?__
   - In the same directory where you have live editor, in *Logs* folder 

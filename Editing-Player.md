@@ -78,7 +78,7 @@ To edit player attributes:
 **This won't work for created player**
 
 If you want to change headmodel of one of your players to Messi head model for example you will need his head model ID.
-Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/FC-24-IDs)
+Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/EAFC-24-IDS)
 So, Messi headmodel is is `158023`.
 
 In players editor:

@@ -57,7 +57,7 @@ To open team editor:
 # Changing Manager Head Model
 
 If you want to change headmodel of one of your manager to Messi head model for example you will need his head model ID.
-Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/FC-24-IDs)
+Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/EAFC-24-IDS)
 So, Messi headmodel is is `158023`.
 
 - When in team editor, click on `Manager` tab

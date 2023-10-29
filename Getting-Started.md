@@ -5,7 +5,7 @@
 - [Running the game without EAAC](#running-the-game-without-eaac)
 - [Installing FC 24 Live Editor](#installing-FC-24-live-editor)
 - [Launching FC 24 Live Editor](#launching-FC-24-live-editor)
-- [Launching FC 24 Live Editor with FC Mod Manager Mods](#launching-FC-24-live-editor-with-fc-mod-manager-mods)
+- [Launching FC 24 Live Editor with FIFA Mod Manager Mods](#launching-FC-24-live-editor-with-fifa-mod-manager-mods)
 
 # Getting Started
 This is a brief walk-through tutorial that illustrates how to run and use FC 24 Live Editor. 
@@ -54,9 +54,9 @@ After unziping/installing your folder with the tool should look like this:
 ![](https://i.imgur.com/dNvLNyP.png)
 
 
-# Launching FC 24 Live Editor with FC Mod Manager Mods
+# Launching FC 24 Live Editor with FIFA Mod Manager Mods
 
-You can use Live Editor with the FC Mod Manager Mods.
+You can use Live Editor with the FIFA Mod Manager Mods.
 All you need to do is to run the FC Live Editor launcher before you open mod manager. Then instead of pressing run game button just run the game via mod manager or whatever method they recommend to run the game with mods.
 
 If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FC

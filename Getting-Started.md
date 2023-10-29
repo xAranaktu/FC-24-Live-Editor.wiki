@@ -59,6 +59,6 @@ After unziping/installing your folder with the tool should look like this:
 You can use Live Editor with the FC Mod Manager Mods.
 All you need to do is to run the FC Live Editor launcher before you open mod manager. Then instead of pressing run game button just run the game via mod manager or whatever method they recommend to run the game with mods.
 
-If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FCModData" in Origin/EA App for FC
+If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FC
 
 ![](https://i.imgur.com/l3rKT0U.png)

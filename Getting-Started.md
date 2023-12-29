@@ -28,19 +28,19 @@ You are using the tool at your own risk.
 Live Editor is using fake `EAAntiCheat.GameServiceLauncher.exe` to run the game without starting the real anticheat. The fake `EAAntiCheat.GameServiceLauncher.exe` will be automatically copied to your game installation dir by the live editor launcher. When you will close Live Editor launcher then it will automatically restore original `EAAntiCheat.GameServiceLauncher.exe`.
 
 # Installing FC 24 Live Editor
-To "install" FC 24 Live Editor you need to download [latest version of it](https://www.patreon.com/xAranaktu/posts?filters%5Btag%5D=Live%20Editor%2023)
+To "install" FC 24 Live Editor you need to download [latest version of it](https://www.patreon.com/collection/96422)
 Simply click on the link to .zip at the bottom of the post
 
-![](https://i.imgur.com/GkMlT7b.png)
+![](https://i.imgur.com/icbaFkA.png)
 
 __IF YOU RUN IT WITHOUT UNZIPPING IT WILL NOT WORK__
 
 Make sure your antivirus isn't blocking the Live Editor.
 
 Then uznip the file using [Winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/) or anything other you have on your PC.
-After unziping/installing your folder with the tool should look like this:
+**After unziping**/installing your folder with the tool should look like this:
 
-![](https://i.imgur.com/DSj0UYv.png)
+![](https://i.imgur.com/KGFGvzv.png)
 
 # Launching FC 24 Live Editor
 1. Run `Launcher.exe`
@@ -56,9 +56,25 @@ After unziping/installing your folder with the tool should look like this:
 
 # Launching FC 24 Live Editor with FIFA Mod Manager Mods
 
-You can use Live Editor with the FIFA Mod Manager Mods.
-All you need to do is to run the FC Live Editor launcher before you open mod manager. Then instead of pressing run game button just run the game via mod manager or whatever method they recommend to run the game with mods.
+You can use Live Editor with the [FIFA Mod Manager](https://www.fifaeditortool.com/) Mods.
+First of all run the game at least once without live editor, but with your mods applied. Do this to make sure that your mods are working fine and are not causing any crashes or other troubles. 
+If you are sure that the mods you are using are fine you can try to run the game with live editor and mods.
 
-If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FC
+To run the game with Live Editor and mods:
 
-![](https://i.imgur.com/l3rKT0U.png)
+1. Clear Advanced Launch Option in EA App/Steam
+
+![](https://i.imgur.com/LuOzgcs.png)
+
+2. Run Live Editor Launcher, go to settings and in "Advanced Launch Options" put this: `-dataPath FIFAModData`
+
+![](https://i.imgur.com/YekYZ6m.png)
+
+3. Run the game
+4. If you see in Fake EAAC Lanucher that the game starts with `-dataPath FIFAModData` argument then your mods are applied correctly.
+
+![](https://i.imgur.com/miGbSAp.png)
+
+Makre sure there is **only one** `-dataPath FIFAModData`, if the same argument is duplicated then the mods won't work
+
+![](https://i.imgur.com/fRBNKLK.png)

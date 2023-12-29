@@ -2,14 +2,8 @@
 - [Make Backups](#make-backups)
 - [Editing teams in Squad File](#editing-teams-in-squad-file)
 - [Open Team Editor](#open-team-editor)
-- [Changing Manager Head Model](#changing-manager-head-model)
-- [Changing Formation](#changing-formation)
-- [Transfer Bans](#transfer-bans)
-- [Editing Standings](#editing-standings)
-- [Editing Fixtures](#editing-fixtures)
-- [Editing Kits](#editing-kits)
-- [Editing Stadium](#editing-stadium)
 - [Saving changes](#saving-changes)
+- [Other](#other)
 
 The FC Live Editor tool is designed to work in **Manager Career Mode**. 
 Some features may not work in player career mode or tournament mode
@@ -54,58 +48,6 @@ To open team editor:
 
 ![](https://i.imgur.com/KsVAhZb.png)
 
-# Changing Manager Head Model
-
-If you want to change headmodel of one of your manager to Messi head model for example you will need his head model ID.
-Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/EAFC-24-IDS)
-So, Messi headmodel is is `158023`.
-
-- When in team editor, click on `Manager` tab
-
-![](https://i.imgur.com/3mEf7zc.png)
-
-- (Only for user team) ManagerID - I set this value to `99999`, but you  can use any id that is unique and ofc. it's not equal to **9999**. **This change will make manager un-editable in game** whenever you will enter "Edit Manager" in-game you will see some generic guy, but during matches everything should work fine as you changed.
-
-- Change Has High Quality Head to `Yes`
-- Change Head Class to `Specific`
-- Change Head Asset ID to the ID you want. `158023` for Messi in this case
-- [Apply Changes](#Saving-changes)
-
-If you want to remove the head model then you need to do the opposite, so:
-
-- (Only for user team) ManagerID - I set this value to `9999`
-- Change Has High Quality Head to `No`
-- Change Head Class to `Generic`
-- Change Head Asset ID to `0` case
-- [Apply Changes](#Saving-changes)
-
-![](https://i.imgur.com/xRUzuNl.png)
-
-# Changing Formation
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Formation-Editor) 
-
-# Transfer Bans
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Transfer-Bans)
-
-# Editing Standings
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Standings)
-
-# Editing Fixtures
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Fixtures)
-
-# Editing Kits
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Kits)
-
-# Editing Stadium
-
-Visit [this page](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Stadium)
-
-
 # Saving changes
 
 After you edit team you need to save to let the game know that you edited something
@@ -114,3 +56,12 @@ This can be done by clicking on `Team` -> `Save` in top left corner of the team 
 ![](https://i.imgur.com/5msj4LV.png)
 
 - Save your career to make the changes permanently.
+
+# Other
+- [Editing Manager](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Manager)
+- [Editing Standings](https://github.com/xAranaktuFC-24-Live-Editor/wiki/Editing-Standings)
+- [Editing Fixtures](https://github.com/xAranaktuFC-24-Live-Editor/wiki/Editing-Fixtures)
+- [Editing Kits](https://github.com/xAranaktu/FC-24-Live-Editorwiki/Editing-Kits)
+- [Editing Stadium](https://github.com/xAranaktuFC-24-Live-Editor/wiki/Editing-Stadium)
+- [Changing Formation](https://github.com/xAranaktuFC-24-Live-Editor/wiki/Formation-Editor)
+- [Transfer Bans](https://github.com/xAranaktu/FC-24-Live-Editorwiki/Transfer-Bans)

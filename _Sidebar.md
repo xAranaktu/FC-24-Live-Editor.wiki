@@ -6,6 +6,8 @@
 * Guides
     * [Editing Player](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Player)
         * [Editing VPRO](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-VPRO)
+        * [Generating Miniface](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Generating-Miniface)
+        * [Importing Miniface](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Importing-Miniface)
     * [Editing Team](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Team)
         * [Editing Manager](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Manager)
         * [Editing Standings](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Editing-Standings)
@@ -17,7 +19,6 @@
     * [Creating Job Offers](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Creating-Job-Offer)
     * [Player Transfers](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Player-Transfers)
     * [Advanced Filters](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Advanced-Filters)
-    * [Generating Miniface](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Generating-Miniface)
-    * [Importing Miniface](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Importing-Miniface)
+    * [Gameplay Editor](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Gameplay-Attribulator)
     * [Modding Legacy Files](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Modding-legacy-files)
     * [Disabling Game Updates & Rollbacking](https://github.com/xAranaktu/FC-24-Live-Editor/wiki/Game-Backup)

@@ -2,7 +2,7 @@
 
 Gameplay attribulator editor can be used to create gameplay mods. Over the years, several threads have been created in various forums ([FIFA 23 Gameplay Lab](https://evoweb.uk/threads/fifa-23-gameplay-lab.94042/) for example) where people shared their knowledge about editing gameplay files in FIFA, so if you are new to gameplay modding you should start from there.
 
-Live Editor gives you access to `Fifa/Attribulator/Gameplay/groups` & `Fifa/Attribulator/PreMatch/groups` that you can find in FET that to this day were used by gameplay modders. I believe that now, when it's possible to edit the gameplay with live editor it should make the process of modifing and understanding gameplay faster and easier because to test the changes you just need to restart the match, not the whole game.
+Live Editor gives you access to `Fifa/Attribulator/Gameplay/groups` & `Fifa/Attribulator/PreMatch/groups` that you can find in FET that to this day were used by gameplay modders. I believe that now, when it's possible to edit the gameplay with live editor it should make the process of modifying and understanding gameplay faster and easier because to test the changes you just need to restart the match, not the whole game.
 
 # How to access Gameplay Attribulator Editor
 

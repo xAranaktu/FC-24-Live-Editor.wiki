@@ -57,9 +57,6 @@ Then uznip the file using [Winrar](https://www.rarlab.com/download.htm) or [7zip
 # Launching FC 24 Live Editor with FIFA Mod Manager Mods
 
 You can use Live Editor with the [FIFA Mod Manager](https://www.fifaeditortool.com/) Mods.
-First of all run the game at least once without live editor, but with your mods applied. Do this to make sure that your mods are working fine and are not causing any crashes or other troubles. 
-If you are sure that the mods you are using are fine you can try to run the game with live editor and mods.
-
 To run the game with Live Editor and mods:
 
 1. Clear Advanced Launch Option in EA App/Steam
